@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Psicología - Maríac</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="whatsapp-widget.js" defer></script>
+  <script src="contact-form.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>Maríac - Psicología</h1>
+    <p>Ayudando a las personas a encontrar equilibrio y bienestar</p>
+  </header>
+
+  <nav>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="terapia-individual.html">Terapia individual</a>
+    <a href="terapia-grupal.html">Terapia grupal</a>
+    <a href="consultas-online.html">Consultas online</a>
+    <a href="temas-interes.html">Temas de interés</a>
+    <a href="agendar.html">Agendar cita</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <p>Soy psicóloga con formación en terapia cognitivo-conductual, con más de 5 años de experiencia ayudando a personas a superar desafíos emocionales, ansiedad, depresión y conflictos internos. Mi enfoque se basa en el respeto, la empatía y el crecimiento personal.</p>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <div class="servicios">
+      <div class="servicio">
+        <h3>Terapia individual</h3>
+        <p>Sesiones enfocadas en ansiedad, autoestima, depresión, estrés y crecimiento personal.</p>
+      </div>
+      <div class="servicio">
+        <h3>Terapia grupal</h3>
+        <p>Espacios terapéuticos con otras personas que comparten experiencias similares, ideales para trabajar habilidades sociales, apoyo emocional y crecimiento compartido.</p>
+      </div>
+      <div class="servicio">
+        <h3>Consultas online</h3>
+        <p>Accede a terapia desde casa por videollamada, con la misma calidad profesional.</p>
+      </div>
+      <div class="servicio">
+        <h3>Temas de interés</h3>
+        <ul style="list-style: none; padding-left: 0; color: #333;">
+          <li style="margin-bottom: 0.5rem;"><i class="fas fa-brain" style="margin-right: 0.5rem; color:#5d737e;"></i>Ansiedad y manejo del estrés</li>
+          <li style="margin-bottom: 0.5rem;"><i class="fas fa-heart" style="margin-right: 0.5rem; color:#5d737e;"></i>Autoestima y amor propio</li>
+          <li style="margin-bottom: 0.5rem;"><i class="fas fa-cloud-meatball" style="margin-right: 0.5rem; color:#5d737e;"></i>Depresión y estado de ánimo</li>
+          <li style="margin-bottom: 0.5rem;"><i class="fas fa-people-arrows" style="margin-right: 0.5rem; color:#5d737e;"></i>Relaciones interpersonales y de pareja</li>
+          <li style="margin-bottom: 0.5rem;"><i class="fas fa-feather-alt" style="margin-right: 0.5rem; color:#5d737e;"></i>Duelo y pérdidas emocionales</li>
+          <li style="margin-bottom: 0.5rem;"><i class="fas fa-seedling" style="margin-right: 0.5rem; color:#5d737e;"></i>Crecimiento personal y sentido de vida</li>
+          <li style="margin-bottom: 0.5rem;"><i class="fas fa-user-circle" style="margin-right: 0.5rem; color:#5d737e;"></i>Autoconocimiento y desarrollo emocional</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Tienes preguntas o deseas agendar una cita? Escríbeme:</p>
+    <form id="contact-form">
+      <input type="text" name="nombre" placeholder="Nombre" required />
+      <input type="text" name="apellido" placeholder="Apellido" required />
+      <input type="text" name="telefono" placeholder="Teléfono" required />
+      <input type="email" name="email" placeholder="Correo electrónico" required />
+      <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+      <label style="display: flex; align-items: flex-start; gap: 0.5rem; font-size: 0.9rem; text-align: left;">
+        <input type="checkbox" name="aceptaTerminos" required style="width: auto; margin-top: 0.2rem;" />
+        <span>He leído y acepto la <a href="aviso-privacidad.html" target="_blank">Política de Tratamiento de Datos Personales</a>.</span>
+      </label>
+      <button type="submit">Enviar mensaje</button>
+      <div id="form-mensaje" class="form-mensaje"></div>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Mariac - Psicóloga. Todos los derechos reservados.</p>
+    <p style="margin: 0.3rem 0 0; font-size: 0.85rem;"><a href="aviso-privacidad.html" style="color: #dcdcdc;">Política de Tratamiento de Datos Personales</a></p>
+    <div style="margin-top: 1rem;">
+      <a href="https://facebook.com/share/193CoyAznq/" target="_blank" style="margin: 0 10px; color: #3b5998;">
+        <i class="fab fa-facebook fa-2x"></i>
+      </a>
+      <a href="https://tiktok.com/@cronicamente_mariac" target="_blank" style="margin: 0 10px; color: #000000;">
+        <i class="fab fa-tiktok fa-2x"></i>
+      </a>
+      <a href="https://youtube.com/@cronicamente" target="_blank" style="margin: 0 10px; color: #ff0000;">
+        <i class="fab fa-youtube fa-2x"></i>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>

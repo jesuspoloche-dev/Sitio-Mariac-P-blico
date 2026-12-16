@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agendar cita - Maríac</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="whatsapp-widget.js" defer></script>
+  <script src="agendar.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Agenda tu cita</h1>
+    <p>Elige el día y la hora que mejor te funcionen</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="terapia-individual.html">Terapia individual</a>
+    <a href="terapia-grupal.html">Terapia grupal</a>
+    <a href="consultas-online.html">Consultas online</a>
+    <a href="temas-interes.html">Temas de interés</a>
+    <a href="agendar.html">Agendar cita</a>
+  </nav>
+
+  <main>
+    <label for="fecha" style="font-weight: bold; display: block; margin-bottom: 0.5rem;">1. Elige una fecha</label>
+    <input type="date" id="fecha" style="padding: 0.6rem; border-radius: 5px; border: 1px solid #ccc;" />
+
+    <h3 style="margin-top: 2rem;">2. Elige un horario disponible</h3>
+    <div id="horarios">Selecciona primero una fecha.</div>
+
+    <form id="appointment-form" style="display: none; margin-top: 2rem;">
+      <h3>3. Completa tus datos</h3>
+      <input type="hidden" id="hora-elegida" />
+      <input type="text" name="nombre" placeholder="Nombre completo" required />
+      <input type="text" name="telefono" placeholder="Teléfono" required />
+      <input type="email" name="email" placeholder="Correo electrónico" required />
+      <select name="modalidad" required>
+        <option value="individual">Terapia individual</option>
+        <option value="grupal">Terapia grupal</option>
+        <option value="online">Consulta online</option>
+      </select>
+      <textarea name="notas" rows="3" placeholder="¿Algo que quieras contarme antes de la sesión? (opcional)"></textarea>
+      <label style="display: flex; align-items: flex-start; gap: 0.5rem; font-size: 0.9rem; text-align: left;">
+        <input type="checkbox" name="aceptaTerminos" required style="width: auto; margin-top: 0.2rem;" />
+        <span>He leído y acepto la <a href="aviso-privacidad.html" target="_blank">Política de Tratamiento de Datos Personales</a>.</span>
+      </label>
+      <button type="submit">Confirmar cita</button>
+    </form>
+    <div id="appointment-mensaje" class="form-mensaje"></div>
+  </main>
+
+  <div style="text-align: center;">
+    <a href="index.html" class="boton">
+      <i class="fas fa-home"></i> Volver al inicio
+    </a>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Mariac - Psicóloga. Todos los derechos reservados.</p>
+    <p style="margin: 0.3rem 0 0; font-size: 0.85rem;"><a href="aviso-privacidad.html" style="color: #dcdcdc;">Política de Tratamiento de Datos Personales</a></p>
+    <div style="margin-top: 1rem;">
+      <a href="https://facebook.com/share/193CoyAznq/" target="_blank" style="margin: 0 10px; color: #3b5998;"><i class="fab fa-facebook fa-2x"></i></a>
+      <a href="https://tiktok.com/@cronicamente_mariac" target="_blank" style="margin: 0 10px; color: #000000;"><i class="fab fa-tiktok fa-2x"></i></a>
+      <a href="https://youtube.com/@cronicamente" target="_blank" style="margin: 0 10px; color: #ff0000;"><i class="fab fa-youtube fa-2x"></i></a>
+    </div>
+  </footer>
+</body>
+</html>

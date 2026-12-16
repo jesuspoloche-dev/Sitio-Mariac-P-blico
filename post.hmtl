@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lag="es">
+Headers: Authorization: Bearer <tu-token>
+<body>
+
+  "titulo": "Cómo manejar la ansiedad",
+  "contenido": "Texto de prueba del artículo...",
+  "resumen": "Un resumen corto para la tarjeta del blog",
+  "publicado": true
+</body>
+</html>

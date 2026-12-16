@@ -1,0 +1,162 @@
+/* === Estilos generales === */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+header {
+  background-color: #a7c4bc;
+  padding: 2rem;
+  text-align: center;
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+nav {
+  background-color: #5d737e;
+  text-align: center;
+  padding: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: bold;
+}
+
+section {
+  padding: 3rem 1rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem 1rem;
+  text-align: justify;
+}
+
+h2 {
+  color: #4a5a67;
+}
+
+/* === Botones === */
+a.boton {
+  display: inline-block;
+  background-color: #5d737e;
+  color: white;
+  padding: 0.8rem 1.2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+a.boton:hover {
+  background-color: #3c4f59;
+}
+
+/* === Servicios === */
+.servicios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.servicio {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  flex: 1 1 250px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  border-radius: 10px;
+}
+
+/* === Formularios === */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input, textarea {
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+button {
+  background-color: #5d737e;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #3c4f59;
+}
+
+button:disabled {
+  background-color: #9aa7ac;
+  cursor: not-allowed;
+}
+
+.form-mensaje {
+  padding: 0.8rem;
+  border-radius: 5px;
+  font-size: 0.95rem;
+}
+.form-mensaje.exito {
+  background-color: #e3f3e6;
+  color: #2b6a37;
+  border: 1px solid #b6e0bd;
+}
+.form-mensaje.error {
+  background-color: #fbeaea;
+  color: #a13c3c;
+  border: 1px solid #f0c2c2;
+}
+
+/* === Imágenes de contenido === */
+main img {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 1.5rem;
+}
+
+/* === Footer y redes sociales === */
+footer {
+  background-color: #4a5a67;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+footer a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  line-height: 1;
+}
+
+footer a:hover {
+  color: #dcdcdc;
+}
+
+footer i {
+  font-size: 2rem;
+  vertical-align: middle;
+}

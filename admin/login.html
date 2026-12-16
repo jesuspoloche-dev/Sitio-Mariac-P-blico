@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel - Iniciar sesión</title>
+  <link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Panel de Mariac</h1>
+    <p>Acceso solo para la psicóloga</p>
+  </header>
+
+  <main style="max-width: 400px;">
+    <form id="login-form">
+      <input type="email" name="email" placeholder="Correo" required />
+      <input type="password" name="password" placeholder="Contraseña" required />
+      <button type="submit">Ingresar</button>
+      <div id="login-mensaje" class="form-mensaje"></div>
+    </form>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
