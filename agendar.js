@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:3000/api/appointments";
+const API_BASE = "https://mariac-backend.onrender.com";
 
 async function iniciarPago(citaId, mensajeDiv) {
   try {
