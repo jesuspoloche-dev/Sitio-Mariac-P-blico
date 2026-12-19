@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:3000/api";
+const API_BASE = "https://mariac-backend.onrender.com";
 
 document.addEventListener("DOMContentLoaded", async() =>{
     const contenedor = document.getElementById("lista-posts");
