@@ -1,5 +1,5 @@
 // Cambia esta URL cuando despliegues el backend en un servidor real
-const API_URL = "https://mariac-backend.onrender.com";
+const API_URL = "https://mariac-backend.onrender.com/api/contact";
 
 document.addEventListener("DOMContentLoaded", function () {
   const form = document.getElementById("contact-form");
